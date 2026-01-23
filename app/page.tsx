@@ -17,14 +17,14 @@ export default function ComingSoon() {
             type="video/mp4"
           />
         </video>
-        {/* Gradient overlay */}
-        <div className="absolute inset-0 bg-linear-to-b from-[#050507]/70 via-[#050507]/50 to-[#050507]/90" />
+        {/* Gradient overlay - darker on mobile for readability */}
+        <div className="absolute inset-0 bg-linear-to-b from-[#050507]/85 via-[#050507]/75 to-[#050507]/95 md:from-[#050507]/70 md:via-[#050507]/50 md:to-[#050507]/90" />
         {/* Noise texture */}
         <div className="noise-texture" />
       </div>
 
-      {/* Decorative background blurs */}
-      <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
+      {/* Decorative background blurs - hidden on mobile for readability */}
+      <div className="pointer-events-none absolute inset-0 z-0 hidden overflow-hidden md:block">
         <div className="animate-pulse-glow absolute -left-40 top-1/4 h-[500px] w-[500px] rounded-full bg-[#5b4fed] opacity-20 blur-[150px]" />
         <div className="animate-pulse-glow absolute -right-40 top-1/2 h-[400px] w-[400px] rounded-full bg-[#e91e8c] opacity-15 blur-[150px]" style={{ animationDelay: '2s' }} />
         <div className="animate-pulse-glow absolute bottom-0 left-1/3 h-[300px] w-[300px] rounded-full bg-[#1ecbe1] opacity-10 blur-[120px]" style={{ animationDelay: '1s' }} />
@@ -64,7 +64,7 @@ export default function ComingSoon() {
           </h1>
 
           {/* Subtitle */}
-          <p className="animate-fade-in-up-delay-2 mb-10 max-w-md text-base font-light leading-relaxed text-white/60 md:text-lg">
+          <p className="animate-fade-in-up-delay-2 mb-10 max-w-md text-base md:font-light leading-relaxed text-white/60 md:text-lg">
             Where culture meets community. Be the first to experience the future of creative connection.
           </p>
 
