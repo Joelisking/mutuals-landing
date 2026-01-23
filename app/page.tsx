@@ -18,7 +18,7 @@ export default function ComingSoon() {
           />
         </video>
         {/* Gradient overlay */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#050507]/70 via-[#050507]/50 to-[#050507]/90" />
+        <div className="absolute inset-0 bg-linear-to-b from-[#050507]/70 via-[#050507]/50 to-[#050507]/90" />
         {/* Noise texture */}
         <div className="noise-texture" />
       </div>
@@ -57,7 +57,7 @@ export default function ComingSoon() {
           {/* Headline */}
           <h1 className="animate-fade-in-up-delay-1 mb-6 text-4xl font-medium leading-[1.1] tracking-[-0.03em] text-white md:text-6xl lg:text-7xl">
             Something{" "}
-            <span className="bg-gradient-to-r from-[#1ecbe1] via-[#e91e8c] to-[#ff6b35] bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-[#1ecbe1] via-[#e91e8c] to-[#ff6b35] bg-clip-text text-transparent">
               extraordinary
             </span>{" "}
             is coming
